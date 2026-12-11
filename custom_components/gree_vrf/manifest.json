@@ -1,0 +1,20 @@
+{
+  "domain": "gree_vrf",
+  "name": "Gree VRF (Gree+ cloud)",
+  "codeowners": [
+    "@lighu36"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/lighu36/gree-vrf-ha",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/lighu36/gree-vrf-ha/issues",
+  "loggers": [
+    "custom_components.gree_vrf",
+    "paho"
+  ],
+  "requirements": [
+    "paho-mqtt>=2.1.0"
+  ],
+  "version": "0.2.3"
+}

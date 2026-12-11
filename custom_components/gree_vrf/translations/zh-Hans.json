@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "格力+ 账号",
+        "description": "用你在格力+ App 中登录的账号登录。集成会把账号下所有通过云控（多联机网关）接入的内机都添加进来。",
+        "data": {
+          "username": "邮箱",
+          "password": "密码",
+          "region": "服务器区域"
+        },
+        "data_description": {
+          "region": "你的格力+ 账号所在服务器。中国大陆账号选「中国大陆」。自动探测会依次尝试所有服务器。"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新输入格力+ 密码",
+        "description": "格力+ 云端拒绝了 {username} 已保存的密码。",
+        "data": {
+          "password": "密码"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "邮箱或密码未被接受。",
+      "cannot_connect": "无法连接格力+ 云端，请检查网络后重试。"
+    },
+    "abort": {
+      "already_configured": "该格力+ 账号已配置。",
+      "reauth_successful": "重新认证成功。",
+      "wrong_account": "该密码属于另一个格力+ 账号。"
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "auto": "自动探测",
+        "china": "中国大陆",
+        "australia": "澳大利亚 / 新西兰",
+        "europe": "欧洲",
+        "north_america": "北美",
+        "south_america": "南美",
+        "latin_america": "拉美",
+        "east_south_asia": "东亚 / 东南亚",
+        "india": "印度",
+        "middle_east": "中东",
+        "russia": "俄罗斯"
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "gree_vrf": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "自动",
+              "low": "低风",
+              "medium_low": "中低风",
+              "medium": "中风",
+              "medium_high": "中高风",
+              "high": "高风",
+              "quiet": "静音",
+              "turbo": "强劲"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "off": "关闭",
+              "swing": "全范围扫风"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "indoor_temperature": {
+        "name": "室内温度"
+      },
+      "indoor_humidity": {
+        "name": "室内湿度"
+      },
+      "total_energy": {
+        "name": "累计电量"
+      },
+      "run_time": {
+        "name": "累计运行时长"
+      },
+      "rated_capacity": {
+        "name": "额定容量"
+      },
+      "gateway_units": {
+        "name": "在线内机数"
+      }
+    }
+  }
+}

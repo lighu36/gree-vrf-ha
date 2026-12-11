@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gree+ account",
+        "description": "Sign in with the account you use in the Gree+ app. Every multi-split indoor unit reached through the account's cloud gateway (云控) is added.",
+        "data": {
+          "username": "Email",
+          "password": "Password",
+          "region": "Server region"
+        },
+        "data_description": {
+          "region": "The server your Gree+ account lives on. China mainland accounts use the China server. Auto-detect tries each server in turn."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-enter Gree+ password",
+        "description": "The Gree+ cloud rejected the stored password for {username}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The email or password was not accepted.",
+      "cannot_connect": "Could not reach the Gree+ cloud. Check the network and try again."
+    },
+    "abort": {
+      "already_configured": "This Gree+ account is already configured.",
+      "reauth_successful": "Re-authentication was successful.",
+      "wrong_account": "That password belongs to a different Gree+ account."
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "auto": "Auto-detect",
+        "china": "China mainland",
+        "australia": "Australia / New Zealand",
+        "europe": "Europe",
+        "north_america": "North America",
+        "south_america": "South America",
+        "latin_america": "Latin America",
+        "east_south_asia": "East / South-East Asia",
+        "india": "India",
+        "middle_east": "Middle East",
+        "russia": "Russia"
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "gree_vrf": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "Auto",
+              "low": "Low",
+              "medium_low": "Medium-low",
+              "medium": "Medium",
+              "medium_high": "Medium-high",
+              "high": "High",
+              "quiet": "Quiet",
+              "turbo": "Turbo"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "off": "Off",
+              "swing": "Swing (full range)"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "indoor_temperature": {
+        "name": "Indoor temperature"
+      },
+      "indoor_humidity": {
+        "name": "Indoor humidity"
+      },
+      "total_energy": {
+        "name": "Total energy"
+      },
+      "run_time": {
+        "name": "Run time"
+      },
+      "rated_capacity": {
+        "name": "Rated capacity"
+      },
+      "gateway_units": {
+        "name": "Indoor units online"
+      }
+    }
+  }
+}
